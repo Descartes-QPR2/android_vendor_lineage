@@ -14,5 +14,6 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/extras/config.mk)
 
 ifeq ($(WITH_GMS),true)
-$(call inherit-product, vendor/gms/gms_pico.mk)
+GMS_MAKEFILE ?= gms_pico.mk
+$(call inherit-product, vendor/gms/$(GMS_MAKEFILE))
 endif
