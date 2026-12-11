@@ -15,3 +15,5 @@ $(call add_soong_config_namespace,lineageVarsPlugin)
 $(foreach v,KERNEL_ARCH KERNEL_BUILD_OUT_PREFIX KERNEL_CROSS_COMPILE KERNEL_MAKE_CMD KERNEL_MAKE_FLAGS KERNEL_PATH PATH_OVERRIDE_SOONG TARGET_KERNEL_CONFIG TARGET_KERNEL_SOURCE TARGET_KERNEL_PLATFORM_TARGET TARGET_PREBUILT_KERNEL_HEADERS,$(call add_soong_config_var,lineageVarsPlugin,$(v)))
 
 include device/lineage/sepolicy/common/sepolicy.mk
+
+BOARD_USES_FULL_RECOVERY_IMAGE ?= true
