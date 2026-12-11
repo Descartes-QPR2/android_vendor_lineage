@@ -13,6 +13,18 @@ PRODUCT_PRODUCT_PROPERTIES += \
 PRODUCT_COPY_FILES += \
     vendor/lineage/bootanimation/bootanimation_$(DESCARTES_BOOTANIMATION_WIDTH).zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
 
+PRODUCT_PACKAGES += \
+    Aperture \
+    Backgrounds \
+    Camelot \
+    DeskClock \
+    Etar \
+    ExactCalculator \
+    Glimpse \
+    Jelly \
+    Recorder \
+    Twelve
+
 $(call inherit-product, vendor/extras/config.mk)
 
 ifeq ($(WITH_GMS),true)
