@@ -14,6 +14,12 @@ PRODUCT_COPY_FILES += \
     vendor/lineage/bootanimation/bootanimation_$(DESCARTES_BOOTANIMATION_WIDTH).zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
 
 PRODUCT_PACKAGES += \
+    framework_compatibility_matrix.lineage.xml
+
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+PRODUCT_BROKEN_VERIFY_USES_LIBRARIES := true
+
+PRODUCT_PACKAGES += \
     Aperture \
     Backgrounds \
     Camelot \
