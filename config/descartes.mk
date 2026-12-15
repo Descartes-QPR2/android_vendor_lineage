@@ -31,6 +31,7 @@ PRODUCT_PACKAGES += \
     Recorder \
     Twelve
 
+PRODUCT_PACKAGE_OVERLAYS += vendor/lineage/overlay/common
 
 ifeq ($(WITH_GMS),true)
 GMS_MAKEFILE ?= gms_pico.mk
