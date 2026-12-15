@@ -31,7 +31,6 @@ PRODUCT_PACKAGES += \
     Recorder \
     Twelve
 
-$(call inherit-product, vendor/extras/config.mk)
 
 ifeq ($(WITH_GMS),true)
 GMS_MAKEFILE ?= gms_pico.mk
